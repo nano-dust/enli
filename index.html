@@ -132,7 +132,14 @@ onStateChange(e){
 }})}
 </script><script async src="https://www.youtube.com/iframe_api"></script><script>
 if(location.origin==='https://nano-dust.github.io' && !navigator.webdriver){
- const countView=()=>fetch('https://enli-count-k7p.exacttune262144.chatgpt.site/hit',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{});
+ const recordView=async()=>{
+ const k='enli:last-counted-v1',today=new Date(Date.now()+32400000).toISOString().slice(0,10);
+ let mode='view';
+ try{const last=localStorage.getItem(k);localStorage.setItem(k+':test','1');localStorage.removeItem(k+':test');mode=!last?'first':last===today?'view':'daily'}catch{}
+ const res=await fetch('https://enli-count-k7p.exacttune262144.chatgpt.site/hit?visit='+mode,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true});
+ if(res.ok&&mode!=='view')localStorage.setItem(k,today);
+};
+const countView=()=> (navigator.locks?navigator.locks.request('enli-count',recordView):recordView()).catch(()=>{});
  if(document.prerendering)document.addEventListener('prerenderingchange',countView,{once:true});
  else countView();
 }
