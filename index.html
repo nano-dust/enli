@@ -1,4 +1,14 @@
-<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>엔리전 파티원 모집</title>
+<!doctype html><html lang="ko" prefix="og: https://ogp.me/ns#"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>엔리전 파티원 모집</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://nano-dust.github.io/enli/">
+<meta property="og:title" content="엔리전 파티원 모집">
+<meta property="og:description" content="1월 9일·10일 일산 킨텍스에서 만나요! 엔드필드 1주년 페스티벌, 사복도 코스프레도 대환영이에요.">
+<meta property="og:image" content="https://nano-dust.github.io/enli/festival.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="454">
+<meta property="og:image:alt" content="엔드필드 1주년 페스티벌 공식 일러스트">
 <style>
 *{box-sizing:border-box}body{background:#121413;color:#f6f5ef;margin:0;font:16px Arial,sans-serif;word-break:keep-all}main{width:min(1140px,92%);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}header,footer,small{font:bold 12px monospace;letter-spacing:1px}header{height:74px}b,small,a{color:#ffe130}button{cursor:pointer;background:transparent;color:inherit;border:1px solid #575955;padding:13px 17px;font-weight:bold}button:hover{border-color:#ffe130}section{position:relative;background:#202320;overflow:hidden;padding:5%;isolation:isolate}svg{position:absolute;right:0;top:0;height:100%;z-index:-2}section:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#181b19 25%,transparent 75%);z-index:-1}h1{font-size:clamp(54px,8vw,102px);line-height:1.04;letter-spacing:-.075em;margin:27px 0}p{color:#cbcec7;line-height:1.7}section p{color:white;font-weight:bold;margin-bottom:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:7%;padding:40px 0}h2{letter-spacing:-1px;margin:0 0 20px}.row button{flex:1;font-size:16px}button[aria-pressed=true]{color:#ffe130;background:#ffe13012;border-color:#ffe130}#copy{width:100%;margin-top:12px;background:#ffe130;color:#171817;border:none;font-size:16px;padding:17px}#hint{font-size:13px}aside{border-top:1px solid #484942;display:flex;align-items:center;gap:24px;padding:25px 0}iframe{border:none;width:360px;height:203px;max-width:100%}footer{padding:22px 0;color:#999}a{font-size:14px}
 @media(max-width:760px){header{height:62px;font-size:10px}header button{padding:10px}section{padding:28px 19px 24px}svg{right:-87px;height:78%}section:before{background:linear-gradient(0deg,#171917 22%,transparent 70%),linear-gradient(90deg,#171917b0,transparent)}section p{margin-top:105px;font-size:14px}.grid{display:block;padding:28px 0}article+article{margin-top:30px}h2{font-size:21px;margin-bottom:12px}p{font-size:15px}aside{display:block}aside div{margin-top:14px}}
@@ -67,7 +77,7 @@ main.intro{position:relative}
 .tickets a{background:#fff121;color:#101216;text-decoration:none;font-weight:700;padding:14px 12px}
 .rossi ul{padding-left:20px;line-height:1.7}.rossi li::marker{color:#fff121}
 @media(max-width:420px){.tickets{padding:10px;gap:8px}.tickets time{font-size:12px}.tickets a{padding:13px 8px;font-size:13px}}
-</style><main class="intro"><header><span><b>◢◢</b> ENDFIELD　/　1ST ANNIV.</span><button id=sound>♫　BGM</button></header>
+</style></head><body><main class="intro"><header><span><b>◢◢</b> ENDFIELD　/　1ST ANNIV.</span><button id=sound>♫　BGM</button></header>
 <section><div><small>●　모집 중</small><h1>엔리전<br><b>파티원 모집</b></h1>
 <p>2027. 01. 09 (토) — 01. 10 (일)<br>일산 킨텍스 제2전시장 10A홀</p><div class="tickets"><div><time datetime="2026-12-21T19:00:00+09:00">12월 21일 (월) 오후 7시 예매 오픈</time><strong id="clock" role="timer"></strong></div><a href="https://m.ticketlink.co.kr/product/67585" target="_blank" rel="noopener">티켓링크 예매 ↗</a></div></div></section>
 <p hidden id=hintAudio>음악이 안 들리세요?　<a href="#player">플레이어 보기</a> · <a href="https://music.youtube.com/watch?v=OG-kdPECvi4" target=_blank>원곡 열기 ↗</a></p><div class=grid><article><h2>심심하실까 봐 걱정이실 관리자님께</h2>
@@ -131,4 +141,4 @@ onStateChange(e){
  if(e.data===2&&playing){clearInterval(fade);playing=false;btn.textContent='▶ BGM 재생';info.textContent='일시 정지'}
 },onAutoplayBlocked:fallback,onError(){failed=true;playing=false;fallback();if(!entered)document.querySelector('.guide').textContent='영상 연결 실패 · 아래 ‘음악 없이 입장’을 눌러주세요.'}
 }})}
-</script><script async src="https://www.youtube.com/iframe_api"></script></html>
+</script><script async src="https://www.youtube.com/iframe_api"></script></body></html>
