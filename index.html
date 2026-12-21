@@ -141,4 +141,10 @@ onStateChange(e){
  if(e.data===2&&playing){clearInterval(fade);playing=false;btn.textContent='▶ BGM 재생';info.textContent='일시 정지'}
 },onAutoplayBlocked:fallback,onError(){failed=true;playing=false;fallback();if(!entered)document.querySelector('.guide').textContent='영상 연결 실패 · 아래 ‘음악 없이 입장’을 눌러주세요.'}
 }})}
-</script><script async src="https://www.youtube.com/iframe_api"></script></body></html>
+</script><script async src="https://www.youtube.com/iframe_api"></script><script>
+if(location.origin==='https://nano-dust.github.io' && !navigator.webdriver){
+ const countView=()=>fetch('https://enli-count-k7p.exacttune262144.chatgpt.site/hit',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{});
+ if(document.prerendering)document.addEventListener('prerenderingchange',countView,{once:true});
+ else countView();
+}
+</script></body></html>
